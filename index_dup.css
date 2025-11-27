@@ -1,0 +1,5 @@
+/* index_dup.css — helper copy (not used). If you want identical styling across pages, keep this or delete. */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+:root{--bg:#0f172a;--card:#0b1220;--muted:#94a3b8;--accent-1: #00c2a8;--accent-2: #6a5cff;--accent-3: #ff6b6b;--accent-4: #ffd166;--glass: rgba(255,255,255,0.06);--glass-2: rgba(255,255,255,0.03);} 
+*{box-sizing:border-box}html,body{height:100%}body{font-family:'Poppins',Segoe UI, Roboto, Arial, sans-serif;margin:0;background:linear-gradient(135deg,#071426 0%, #08192d 50%, #052f2f 100%);color:#e6eef6; -webkit-font-smoothing:antialiased}.container{max-width:1000px;margin:0 auto;padding:24px}

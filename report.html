@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Report — EcoGuard Demo</title>
+  <link rel="stylesheet" href="report.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1>Report a Dirty Spot (Demo)</h1>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="features.html">Features</a>
+        <a href="report.html">Report</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <form id="reportForm" class="report-form">
+      <label for="location">Enter location of dirt</label>
+      <input id="location" name="location" type="text" placeholder="e.g., 2nd floor near Library" required>
+
+      <label for="photo">Upload photo (optional)</label>
+      <input id="photo" name="photo" type="file" accept="image/*">
+
+      <button type="submit" class="btn primary">Submit</button>
+    </form>
+
+    <div class="recorder-controls" style="margin-top:1rem;">
+      <button id="exportLogs" class="btn">Export logs (JSON)</button>
+      <button id="clearLogs" class="btn">Clear logs</button>
+      <span id="logCount" style="margin-left:0.5rem;">Logs: 0</span>
+    </div>
+
+    <div id="message" class="message" aria-live="polite" hidden>
+      ✅ Thank you! The cleaning team has been notified.
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>Demo only — no data is actually sent.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
